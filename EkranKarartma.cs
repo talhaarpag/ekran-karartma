@@ -284,7 +284,7 @@ static class Program
             if (kapatIstendi) return;
             Application.EnableVisualStyles();
             var app = new TepsiUygulamasi(goster, kapat, Array.IndexOf(args, "--sessiz") >= 0);
-            // Yalnızca Testler.cs kullanır: ekran karanlıkken donma ve çökme benzetimi.
+            // Yalnızca test için: ekran karanlıkken donma ve çökme benzetimi.
             if (Array.IndexOf(args, "--test-don") >= 0) app.Gonder(() => { app.Ayarla(0); Thread.Sleep(15000); });
             if (Array.IndexOf(args, "--test-hata") >= 0) app.Gonder(() => { app.Ayarla(0); Thread.Sleep(1500); throw new Exception("test"); });
             Application.Run(app);

@@ -30,8 +30,8 @@ Karartma yazılımla yapılır, **arka ışık kapanmaz**. %0'da görüntü tama
 - **Gamma rampası:** Windows %50'ye kadar kabul etti, %49 ve altını reddetti.
 - **Magnification API tam ekran renk matrisi:** %0'a kadar çalıştı ve süreç bitince kendiliğinden kalktı. Kullanılan yöntem bu; bütün masaüstüne, dolayısıyla bütün monitörlere uygulanır.
 
-## Derleme ve test
+## Derleme
 
-`.\build.bat` derler. `.\testler.exe` uygulamayı gerçek tuşlarla dener; yaklaşık 20 saniye sürer, ekran birkaç kez kısa süre kararır. Önce çalışan uygulamayı kapatın (`EkranKarartma.exe --kapat`).
+Uygulamayı kapatıp `.\build.bat` çalıştırın. Windows ile gelen .NET Framework 4 yeterlidir.
 
 Otomatik başlatma ayarlanmamıştır.
