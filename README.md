@@ -1,6 +1,8 @@
 # Ekran Karartma
 
-Tepside duran, ekranı %100'den %0'a kadar karartan Windows 11 uygulaması. Kurulum gerekmez: `EkranKarartma.exe` dosyasını çalıştırın.
+Tepside duran, ekranı %100'den %0'a kadar karartan Windows 11 uygulaması.
+
+**[EkranKarartma.exe dosyasını indir](https://github.com/talhaarpag/ekran-karartma/raw/main/EkranKarartma.exe)** ve çalıştır. Kurulum gerekmez. Dosya imzalı olmadığı için Windows ilk açılışta "Windows kişisel bilgisayarınızı korudu" uyarısı gösterebilir. İstersen aşağıdaki adımla kaynak koddan kendin de derleyebilirsin.
 
 | Kısayol | İşlev |
 |---|---|
